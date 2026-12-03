@@ -46,6 +46,24 @@ Minglai Shao received his doctoral degree in the School of Computer Science and 
 <ul>
   <p style="line-height:2.em;">
   <li> 
+   (<strong>CCF A</strong>) MetaFlow: Rapid Task Adaptation for Agent Workflow Planning <br />
+   Haoyu Lu, Chen Zhao, shuai he, <strong>Minglai Shao*</strong>, Xintao Wu, Yan Gao
+   The Forty-First AAAI Conference on Artificial Intelligence(<strong>AAAI 2027</strong>) 
+  </li> 
+
+  <li> 
+   (<strong>CCF A</strong>) SCRec: Hierarchical Simplicial Modeling for Self-Supervised Recommendation <br />
+   Yumeng Wang, Qiyao Peng, Mingqiao Zhang, Wenjun Wang, <strong>Minglai Shao</strong>
+   The Forty-First AAAI Conference on Artificial Intelligence(<strong>AAAI 2027</strong>) 
+  </li> 
+  
+  </p>
+</ul>
+
+<strong>2026</strong>
+<ul>
+  <p style="line-height:2.em;">
+  <li> 
    (<strong>CCF A</strong>) Out-of-Distribution Detection with Positive and Negative Prompt Supervision Using Large Language Models <br />
    Zhixia He, Chen Zhao, <strong>Minglai Shao*</strong>, Xintao Wu, Xujiang Zhao, Dong Li, Qin Tian, Linlin Yu  <br />
    The Fortieth AAAI Conference on Artificial Intelligence (<strong>AAAI 2026</strong>) 
