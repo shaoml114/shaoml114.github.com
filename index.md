@@ -250,11 +250,11 @@ Minglai Shao received his doctoral degree in the School of Computer Science and 
     Expert Systems with Applications 
   </li> 
 
-    <li> 
+  <li> 
   	(<strong>SCI 2区</strong>)MeDPR: Memory-augmented deception prototypes learning with dynamic routing for fake news detection<br />
     Yihong Menga, Hong Wanga, Jun Zhao, <strong>Minglai Shao</strong> <br />
     Neurocomputing
-    </li> 
+  </li> 
   
   </p>
 </ul>
