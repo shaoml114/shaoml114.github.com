@@ -56,6 +56,12 @@ Minglai Shao received his doctoral degree in the School of Computer Science and 
    Yumeng Wang, Qiyao Peng, Mingqiao Zhang, Wenjun Wang, <strong>Minglai Shao</strong><br />
    The Forty-First AAAI Conference on Artificial Intelligence(<strong>AAAI 2027</strong>) 
   </li> 
+
+  <li> 
+   (<strong>SCI 1区</strong>) Advancing mixture-of-experts via pattern memory and adaptive fusion for multimodal fake news detection <br />
+   Yihong Meng, Hong Wang, Jun Zhao, Yanshen Sun, Chao Wang, <strong>Minglai Shao</strong><br />
+   Information Sciences
+  </li> 
   
   </p>
 </ul>
